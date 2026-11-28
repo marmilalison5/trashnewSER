@@ -1,33 +1,41 @@
-136
+141
 ERNESH MOBILE X - PATCH NOTES
-Update - November 28, 2026 (Live APK 1028 / Game Data 136)
+Update - November 28, 2026 (Live APK 1043 / Game Data 141)
 
 SKILL BALANCE
-- Madness Buff Attack Speed reduced for all classes.
-- Revive skill cooldown adjusted for Shaman and Extreme.
+- Shaman is now a pure support class: attack skills reduced, lifesteal effect removed, Madness Buff lowered.
 
 ITEM BALANCE
-- Attack Speed removed from equipment.
-- Accuracy and Evasion random options removed (also from existing items).
-- Costume Energy rebalanced: weapon costumes reduced, other costumes have no Energy.
-- Power Up boxes are now Bread.
-- Grand Master set replaced by the Deistic set.
+- Weapon costume Energy increased.
+- Hellion weapons: the slow effect is now Freeze (Refine Pill removes it).
+- Vehicle speed rebalanced.
+- Hellion weapon box now gives the correct weapon.
 
 NPC & SHOP
-- Ernesh NPC updated: Deistic Set boxes and Hellion weapons now available.
-- New item seller NPC in the Trade Zone.
-- Shop and NPC clean-up in the campuses.
+- Sky weapons removed from the NPC.
+- Online Shop: new Pets and VIP Scrolls items.
+- Point Shop clean-up.
 
 MAPS & EVENTS
-- Trade Zone is now a Free PK area.
-- Boss Event drops updated.
+- Boss Event: boss names fixed.
+- Boss Event: new EXIT button - leave the event any time.
+- Market: players are no longer disconnected while staying in the Safe Zone.
+
+NEW LOOK
+- New window design for most game windows.
+- NPC Store: items stay in their own slots, touch scroll for long lists.
+- Player Trade now uses the new store design.
+- VIEW button now works for items and boxes in every window.
 
 FIXES
-- GM notice now shows correctly on screen.
-- Private Stats option now hides your stats from other players.
+- Inspect: equipped items are no longer hidden behind the character.
+- Codex list scrolling fixed.
+- Party leader icon fixed.
+- Private Stats now works on every channel.
+- New option to hide other players' badge and title.
 
 NOTE
-- Please update to the newest app (1028).
+- Please update to the newest app (1043).
 
 GAME OPTIMIZATION - BETTER GAMEPLAY & IMPROVED PERFORMANCE!
 ERNESH MOBILE X
