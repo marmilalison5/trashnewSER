@@ -1,41 +1,45 @@
-141
+144
 ERNESH MOBILE X - PATCH NOTES
-Update - November 28, 2026 (Live APK 1043 / Game Data 141)
+Update - November 29, 2026 (Live APK 1073 / Game Data 144)
 
-SKILL BALANCE
-- Shaman is now a pure support class: attack skills reduced, lifesteal effect removed, Madness Buff lowered.
+UPGRADES
+- Burr, Fine Burr, Protection Potion and Luxury Protection Potion never fail anymore (up to +9).
+- From +10 to +25 only Premium Ganil Piece (weapon) and Premium Bail Piece (armor) can upgrade - no fail, but each level needs more pieces in one stack (+10 needs 1 ... +24 needs 15, +25 needs 20).
+- A pop-up now tells you how many pieces you need.
+- Ganil Piece, Bail Piece, Ganil Powder and Bail Powder are now crafting materials (they can no longer upgrade items).
 
-ITEM BALANCE
-- Weapon costume Energy increased.
-- Hellion weapons: the slow effect is now Freeze (Refine Pill removes it).
-- Vehicle speed rebalanced.
-- Hellion weapon box now gives the correct weapon.
+ITEMS & DROPS
+- Hellion weapons: Energy +150.
+- Mining: crystals now drop Main Stone shards, Low Baekdu / Seorak / Halla Crystals and Weapon / Armor / Accessory Refining Stones (High crystals drop more).
+- Boss Event bosses now drop 1 to 4 items, and VIP skill scrolls of every class can drop.
 
-NPC & SHOP
-- Sky weapons removed from the NPC.
-- Online Shop: new Pets and VIP Scrolls items.
-- Point Shop clean-up.
+BATTLE PASS
+- New rewards for Normal and Premium (Pet Food, Batteries, Reset Stats, Deistic Set and Hellion Weapon choice boxes, Wings, Tiger Costume, Siberian Husky, Pet skill, Transforms, Weapon boxes).
+- UNLOCK PREMIUM now opens the in-game payment window, like the Store.
+- Missions now show a picture of what you need (monster, war badge or item).
 
-MAPS & EVENTS
-- Boss Event: boss names fixed.
-- Boss Event: new EXIT button - leave the event any time.
-- Market: players are no longer disconnected while staying in the Safe Zone.
+SHOP
+- Wings and vehicles are now sold as 7 days and 15 days.
+- Weapon costumes are now choice boxes - pick the weapon for your class.
+- Weapon boxes moved to the Weapon Costume tab.
+- Every VIP skill scroll of every class is now in the Online Shop.
 
-NEW LOOK
-- New window design for most game windows.
-- NPC Store: items stay in their own slots, touch scroll for long lists.
-- Player Trade now uses the new store design.
-- VIEW button now works for items and boxes in every window.
+VIP SKILLS
+- New characters learn VIP skills with a VIP skill scroll. Characters that already have VIP skills keep them.
 
-FIXES
-- Inspect: equipped items are no longer hidden behind the character.
-- Codex list scrolling fixed.
-- Party leader icon fixed.
-- Private Stats now works on every channel.
-- New option to hide other players' badge and title.
+WAR EVENTS
+- Capture the Flag: the leaderboard now shows kills and deaths correctly.
+- Royal Rumble: no party inside the battle.
+- War leaderboards and war results have the new window design.
+
+LOGIN & CHARACTER
+- Register: every error now shows a pop-up with the reason.
+- Create Character: picking the gender no longer sends you back to the class step.
+- Create Character preview now shows the Hellion weapons.
+- Faster Character Select and Create (loaded in the background on the login screen).
 
 NOTE
-- Please update to the newest app (1043).
+- Please update to the newest app (1073).
 
 GAME OPTIMIZATION - BETTER GAMEPLAY & IMPROVED PERFORMANCE!
 ERNESH MOBILE X
