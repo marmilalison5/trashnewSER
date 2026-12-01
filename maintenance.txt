@@ -1,2 +1,2 @@
-OFF
-Server moving to Tokyo. Please wait - back soon, then UPDATE the app.
+ON
+Short maintenance - fixing Character Create. Please wait a few minutes.
