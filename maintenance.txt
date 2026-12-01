@@ -1,2 +1,2 @@
 ON
-Short maintenance - fixing Character Create. Please wait a few minutes.
+Server maintenance + big update (about 40 minutes). Please wait, then UPDATE the app.
