@@ -1,5 +1,2 @@
-ON
-OFFICIAL RELEASE
-Open Beta has ended - thank you for playing!
-The server opens on December 5 at 7:00 PM (Philippine time).
-[opens 2026-12-05 11:00 UTC]
+OFF
+Server moving to Tokyo. Please wait - back soon, then UPDATE the app.
