@@ -1,2 +1,2 @@
-ON
-Quick server restart (about 10 minutes). Please wait.
+OFF
+Server moving to Tokyo. Please wait - back soon, then UPDATE the app.
