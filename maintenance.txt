@@ -1,2 +1,2 @@
-ON
-Short maintenance (item fix + refunds). Please wait.
+OFF
+Server moving to Tokyo. Please wait - back soon, then UPDATE the app.
