@@ -1,45 +1,36 @@
-144
+242
 ERNESH MOBILE X - PATCH NOTES
-Update - November 29, 2026 (Live APK 1073 / Game Data 144)
+Update - December 17, 2026 (Live APK 1376 / Game Data 242)
 
-UPGRADES
-- Burr, Fine Burr, Protection Potion and Luxury Protection Potion never fail anymore (up to +9).
-- From +10 to +25 only Premium Ganil Piece (weapon) and Premium Bail Piece (armor) can upgrade - no fail, but each level needs more pieces in one stack (+10 needs 1 ... +24 needs 15, +25 needs 20).
-- A pop-up now tells you how many pieces you need.
-- Ganil Piece, Bail Piece, Ganil Powder and Bail Powder are now crafting materials (they can no longer upgrade items).
+CLUB WAR
+- Club War is now fought on a new map. Schedule is the same.
+- From the Market, the Club War gate goes straight to the Lead Waiting Room.
+- In the Waiting Room pick Center, Left or Right to enter the war map. Gates on the war map lead back to the Waiting Room, and the Waiting Room has a gate back to the Market.
+- The Center / Left / Right entrances are shown on the map window.
+- The Club War holder club now earns tax.
 
-ITEMS & DROPS
-- Hellion weapons: Energy +150.
-- Mining: crystals now drop Main Stone shards, Low Baekdu / Seorak / Halla Crystals and Weapon / Armor / Accessory Refining Stones (High crystals drop more).
-- Boss Event bosses now drop 1 to 4 items, and VIP skill scrolls of every class can drop.
+CHANGE CLASS CARD
+- New Change Class Card in the Online Shop (MISC tab): 200 Diamonds.
+- The card cannot be traded, dropped, stored in the locker or split, and it is used up when you change class.
 
 BATTLE PASS
-- New rewards for Normal and Premium (Pet Food, Batteries, Reset Stats, Deistic Set and Hellion Weapon choice boxes, Wings, Tiger Costume, Siberian Husky, Pet skill, Transforms, Weapon boxes).
-- UNLOCK PREMIUM now opens the in-game payment window, like the Store.
-- Missions now show a picture of what you need (monster, war badge or item).
+- Battle Pass Premium now activates directly with 100 Diamonds - no card needed.
 
-SHOP
-- Wings and vehicles are now sold as 7 days and 15 days.
-- Weapon costumes are now choice boxes - pick the weapon for your class.
-- Weapon boxes moved to the Weapon Costume tab.
-- Every VIP skill scroll of every class is now in the Online Shop.
+POTIONS & NPC SHOP
+- Buff potions can now be put on the potion slots.
+- New NPC shop items: Full Buff, Fury, Concentration, Furious and Hardness potions (5,000 gold each).
+- CRAZY Time Fate Box at the NPC: 5,000 gold.
 
-VIP SKILLS
-- New characters learn VIP skills with a VIP skill scroll. Characters that already have VIP skills keep them.
+DROPS & ITEMS
+- Shibuya: Hellion weapons, Deistic set parts and VIP accessories drop more often (10% each per roll); Protection Potion 7%.
+- Bail Powder is now a Rare item (like Ganil Powder).
 
-WAR EVENTS
-- Capture the Flag: the leaderboard now shows kills and deaths correctly.
-- Royal Rumble: no party inside the battle.
-- War leaderboards and war results have the new window design.
+YOUTUBE BILLBOARD
+- The big screens in the Market and Lead now play YouTube videos, the same video at the same time for everyone.
+- You hear it only near a screen, and the game music goes quiet while you hear it.
+- Volume, mute and HIDE buttons on the billboard row.
 
-LOGIN & CHARACTER
-- Register: every error now shows a pop-up with the reason.
-- Create Character: picking the gender no longer sends you back to the class step.
-- Create Character preview now shows the Hellion weapons.
-- Faster Character Select and Create (loaded in the background on the login screen).
+FIXES
+- Tablets (Huawei MatePad and others): no more freeze at Create Character.
 
-NOTE
-- Please update to the newest app (1073).
-
-GAME OPTIMIZATION - BETTER GAMEPLAY & IMPROVED PERFORMANCE!
-ERNESH MOBILE X
+Please UPDATE the app to 1376 when asked.
