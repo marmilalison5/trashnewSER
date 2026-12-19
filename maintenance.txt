@@ -1,2 +1,2 @@
-OFF
-Server moving to Tokyo. Please wait - back soon, then UPDATE the app.
+ON
+Short maintenance: server update + Club War map back. Please update the app and wait.
