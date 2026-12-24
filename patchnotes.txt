@@ -1,39 +1,31 @@
-244
+287
 ERNESH MOBILE X - PATCH NOTES
-Update - December 17, 2026 (Live APK 1377 / Game Data 244)
+Update - December 24, 2026 (Game Data 287)
 
-CLUB WAR
-- Club War is now fought on a new map. Schedule is the same.
-- From the Market, the Club War gate goes straight to the Lead Waiting Room.
-- In the Waiting Room pick Center, Left or Right to enter the war map. Gates on the war map lead back to the Waiting Room, and the Waiting Room has a gate back to the Market.
-- The Center / Left / Right entrances are shown on the map window.
-- The Club War holder club now earns tax.
+MAINTENANCE COMPENSATION
+- FREE Christmas Costume Set Box [7D]: Hat, Shirt, Pants, White Gloves and Shoes, for male and female.
+- One box per account, in your Item Bank. It cannot be traded or dropped.
+- Keep 5 empty bag slots before you open it. The 7 days start when you open the box.
 
-CHANGE CLASS CARD
-- New Change Class Card in the Online Shop (MISC tab): 200 Diamonds. Every account with a character got one free in the Item Bank.
-- Changing into Assassin is not available.
-- The card cannot be traded, dropped, stored in the locker or split, and it is used up when you change class.
+GUILD & PARTY
+- Guilds now have a maximum of 50 members.
+- All guild members were removed. Only the Guild Leader remains, so please join your guild again.
+- FREE Change School Card, one per account, in your Item Bank. It cannot be traded or dropped.
+- A party can now have up to 15 players.
+- Guild Alliance is disabled for now.
 
-BATTLE PASS
-- Battle Pass Premium now activates directly with 100 Diamonds - no card needed.
+WAR SCHEDULE
+- Club War: Monday, Wednesday and Saturday, 9:00 PM.
+- Tyranny takes the free Club War slots: Sunday and Friday, 9:00 PM.
+- Channel 1 is now a no-PK channel. War events and the Market are not affected.
 
-FULL BUFF, CRAZY TIME & NPC POTIONS
-- Full Buff, the CRAZY Time Fate Box and the new Fury / Hardness / Concentration / Furious potions are no longer sold by any NPC.
-- The ones you bought were taken back and the gold you paid was returned to your character.
-- CRAZY Time Fate Boxes now last 2 minutes and work only on war event maps (Club War, Tyranny, School Wars, CTF, Royal Rumble, CDM, Bar Tower). CRAZY Time from monsters is unchanged.
-- Buff potions can still be put on the potion slots.
-
-DROPS & ITEMS
-- Shibuya: Hellion weapons, Deistic set parts and VIP accessories drop more often (10% each per roll).
-- Bail Powder is now a Rare item (like Ganil Powder).
-- Shibuya drop rates of Protection Potion: 7%.
-
-YOUTUBE BILLBOARD
-- The big screens in the Market and Lead now play YouTube videos, the same video at the same time for everyone.
-- You hear it only near a screen, and the game music goes quiet while you hear it.
-- Volume, mute and HIDE buttons on the billboard row.
+ITEMS & UPGRADE
+- New Deistic set boxes at the LUFFY NPC: 500,000,000 gold each. Pick one part of your class set: it comes out +15 with 4 maximum random options.
+- Normal Ganil Piece and Bail Piece can upgrade again, up to +15, with 100% success. Above +15 you need the Premium pieces.
+- The sell price of all items to NPCs is now 0.
 
 FIXES
-- Tablets (Huawei MatePad and others): no more freeze at Create Character.
-
-Please UPDATE the app to 1377 when asked.
+- The free pet can only learn Pick Up Money. Other pet skill books now go to your permanent pet.
+- HP cut and negative HP recovery from different players no longer stack on one target.
+- Item exchange: your materials are no longer used up when something is missing or your bag is full.
+- Game Optimization
