@@ -1,31 +1,38 @@
-287
+291
 ERNESH MOBILE X - PATCH NOTES
-Update - December 24, 2026 (Game Data 287)
-
-MAINTENANCE COMPENSATION
-- FREE Christmas Costume Set Box [7D]: Hat, Shirt, Pants, White Gloves and Shoes, for male and female.
-- One box per account, in your Item Bank. It cannot be traded or dropped.
-- Keep 5 empty bag slots before you open it. The 7 days start when you open the box.
+Update - December 26, 2026 (Game Data 291)
 
 GUILD & PARTY
-- Guilds now have a maximum of 50 members.
-- All guild members were removed. Only the Guild Leader remains, so please join your guild again.
-- FREE Change School Card, one per account, in your Item Bank. It cannot be traded or dropped.
-- A party can now have up to 15 players.
-- Guild Alliance is disabled for now.
+- Guilds now have a maximum of 8 members.
+- All guild members were removed. Only the Guild Leader remains, so please join a guild again.
+- In Club War a party can have up to 8 players.
+- Guild Boss is closed for now.
 
-WAR SCHEDULE
-- Club War: Monday, Wednesday and Saturday, 9:00 PM.
-- Tyranny takes the free Club War slots: Sunday and Friday, 9:00 PM.
-- Channel 1 is now a no-PK channel. War events and the Market are not affected.
+WAR RULES
+- If you enter a war more than 15 minutes after it starts, you get no reward.
+- If you leave a war and do not come back within 3 minutes, you get no reward and no contribution points.
+- School Wars: if only one school is left for 10 minutes, that school wins and gets the reward amount of the losing side.
+- School Wars and Capture the Flag: registration is now 5 minutes.
+- Club War: players who are not in your guild have a red name.
 
-ITEMS & UPGRADE
-- New Deistic set boxes at the LUFFY NPC: 500,000,000 gold each. Pick one part of your class set: it comes out +15 with 4 maximum random options.
-- Normal Ganil Piece and Bail Piece can upgrade again, up to +15, with 100% success. Above +15 you need the Premium pieces.
-- The sell price of all items to NPCs is now 0.
+BATTLE
+- Skills and attacks now miss when the target is out of the skill's range.
+- Attack speed now has a limit for each class.
+- Push skills are now as fast as pull skills.
+- Gunner robot buffs: 10 seconds duration and 300 seconds cooldown, at all skill levels.
+- Gunner Rapid Targeting no longer gives attack speed.
 
-FIXES
-- The free pet can only learn Pick Up Money. Other pet skill books now go to your permanent pet.
-- HP cut and negative HP recovery from different players no longer stack on one target.
-- Item exchange: your materials are no longer used up when something is missing or your bag is full.
+MAP
+- Boss detector: open the map to see where the bosses are. Tap the mark to see the boss, its possible drops and its spawn time.
+- GO TO LOCATION: your character walks to the boss.
+
+ITEMS
+- VIP weapon choice boxes and VIP weapons can now be stored in the locker.
+- Pet cards can no longer be stored in the locker. You can still take out a pet card that is already inside.
+- Training Rosary is no longer part of the freebies.
+
+OTHERS
+- Billboard: choose YouTube or Chrome.
+- A cloned app can now be used: 1 clone per phone, up to 2 per internet connection.
+- Emulator: up to 2 per internet connection.
 - Game Optimization
