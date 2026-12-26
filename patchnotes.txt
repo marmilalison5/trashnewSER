@@ -1,12 +1,15 @@
-291
+292
 ERNESH MOBILE X - PATCH NOTES
-Update - December 26, 2026 (Game Data 291)
+Update - December 26, 2026 (Game Data 292)
 
 GUILD & PARTY
-- Guilds now have a maximum of 8 members.
-- All guild members were removed. Only the Guild Leader remains, so please join a guild again.
-- In Club War a party can have up to 8 players.
-- Guild Boss is closed for now.
+- Guilds now have a maximum of 50 members again.
+- All members are back in the guild they had before the last update, with the same Sub Master.
+- Guilds that were created after the last update were removed. The gold paid to create them was returned to the leader.
+- Guild members who changed their school after the last update are back in their old school.
+- In Club War a party can have up to 15 players.
+- Guild Alliance is still closed.
+- Guild Boss is open again.
 
 WAR RULES
 - If you enter a war more than 15 minutes after it starts, you get no reward.
@@ -18,6 +21,7 @@ WAR RULES
 BATTLE
 - Skills and attacks now miss when the target is out of the skill's range.
 - Attack speed now has a limit for each class.
+- Fixed: some buff skills did not work.
 - Push skills are now as fast as pull skills.
 - Gunner robot buffs: 10 seconds duration and 300 seconds cooldown, at all skill levels.
 - Gunner Rapid Targeting no longer gives attack speed.
